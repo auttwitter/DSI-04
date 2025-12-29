@@ -125,7 +125,6 @@ def test_expected_tickets():
     assert 3000 < expected_50 < 6000, f"Expected tickets for 50% seems wrong: {expected_50}"
     
     # Higher probability should require more tickets
-    expected_50 = expected_tickets_for_duplicate(49, 6, 0.5)
     expected_90 = expected_tickets_for_duplicate(49, 6, 0.9)
     assert expected_90 > expected_50, "Higher probability should require more tickets"
     
