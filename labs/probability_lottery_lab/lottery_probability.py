@@ -6,7 +6,6 @@ and the birthday paradox, which can be applied to lottery analysis.
 """
 
 import math
-from typing import Union
 
 
 def factorial(n: int) -> int:
@@ -202,7 +201,6 @@ def expected_tickets_for_duplicate(n_total: int = 49, n_draw: int = 6,
     if probability <= 0 or probability >= 1:
         raise ValueError("Probability must be between 0 and 1 (exclusive)")
     
-    import math
     n_approx = math.sqrt(2 * total_combinations * math.log(1 / (1 - probability)))
     
     return int(math.ceil(n_approx))
